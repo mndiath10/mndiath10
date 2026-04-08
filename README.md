@@ -51,3 +51,5 @@ I'm a developer and student at the **University of Cincinnati** with a passion f
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mndiath10&color=E00122&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
+
+<!-- Achievement Hunter! -->
